@@ -9,10 +9,16 @@ PID is the comparator. Three TD3 policies choose a command increment using curre
 ## V1
 The residual policy requests PID + 8 × action, action in [-1,1]. Compare PID, PID+feedforward, reactive, perfect-future and noisy-future residuals. 180 training episodes per agent, 18 multi-scenario evaluation episodes. The fixed scenario noise sweep examines one policy, not general robustness.
 
+## Early adaptive authority (historical NB03)
+Five separately trained variants, 300 episodes each; 21 evaluation episodes. The split branches use scales 4 and 7 pp, positive predictive multiplier 1+0.95×event pressure, closing/opening gates and smoothing. Adaptive improves calibrated split but fails against simpler reactive/basic policies; this is not an isolated multiplier ablation.
+
 ## V2
 Future disturbance uses noisy mean/max features; thermal and risk oracles use a deterministic PID rollout with exact future disturbances. Four residual policies and two conventional references are compared. Standard 220 and hard 240 training episodes per agent, 21 evaluation episodes per benchmark. Oracle quality and representation are confounded; hard agents are retrained, not transferred.
 
 ## Authority diagnostics
 Magnitude: mean absolute requested residual / 8 × 100; not forecast-specific authority or saturation frequency. Paired: clone the PID state including controller memory and actuator state, compare unchanged PID with +8-point first-step pulse, then PID in both branches. Horizon six steps; common noise draws, exact exogenous disturbances, persistence comparator. Outputs are conditional local outcomes, not an online adaptive rule.
 
-The fourth notebook, `04_Diagnostics.ipynb`, groups data generation and the two diagnostics without retraining TD3. The paired experiment implementation is embedded and also available as `evidence/paired_authority.py`. The archive `evidence/source_notebooks.zip` contains the three historical repository snapshots, with historical figures stored separately.
+The fifth notebook, `WCASET_Conference_Notebooks/05_Diagnostics.ipynb`, groups data generation, the two original diagnostics and the new comparator experiments without retraining TD3. The paired experiment implementation is embedded and also available as `evidence/paired_authority.py`. The archive `evidence/source_notebooks.zip` contains the three historical repository snapshots, with historical figures stored separately.
+
+## Reviewer comparators
+PID: 121 candidates, 21 calibration profiles (2001–2003), 21 separate hard evaluation episodes. LP-MPC: six-step horizon, L1 tracking + 0.003 absolute slew, 0–100 command and ±10-point slew limits, exact plant model; compare exact future and persistence with identical process draws. Same-state authority is |u_exact−u_persistence|/8 on persistence-MPC states. No TD3 retraining.

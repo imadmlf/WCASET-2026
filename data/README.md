@@ -17,3 +17,5 @@
 ![Example standard and hard synthetic profiles](synthetic_profiles_example.png)
 
 There is no measured data or indoor-temperature column: indoor temperature is generated during policy rollouts. Training profiles are created on demand by the historical notebooks, not all exported here.
+
+`nb03_profiles/`: 22 additional evaluation profiles (3,168 rows) from the restored NB03 original generator. Together with the legacy profiles, 100 evaluation profiles / 14,400 rows. The PID tuning script creates 21 separate calibration profiles on demand.

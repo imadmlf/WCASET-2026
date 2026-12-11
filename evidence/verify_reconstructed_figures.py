@@ -6,7 +6,8 @@ res=pd.read_csv(root/'controller_results.csv'); check=[]; noise_check=[]
 archive=root/'source_notebooks.zip'
 if not archive.exists():
  with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED) as z:
-  for file in sorted((root.parent/'WCASET_Conference_Notebooks').glob('*.ipynb')): z.write(file,file.name)
+  for file in sorted((root.parent/'WCASET_Conference_Notebooks').glob('*.ipynb')):
+   if file.name[:2] in {'01','02','04'}: z.write(file,file.name)
 with zipfile.ZipFile(archive) as z:
  for f in z.namelist():
   n=int(f[:2]); nb=json.loads(z.read(f))
