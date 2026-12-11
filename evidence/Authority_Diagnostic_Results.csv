@@ -1,0 +1,8 @@
+benchmark,method,IAE_C_h,IAE_change_vs_reactive_pct,mean_abs_requested_residual,bound_utilization_pct,time_outside_band_min,source_notebook,cell_zero_based,output_zero_based
+V1 multi-scenario,Reactive residual,2.53535400,0.00000000,5.00965300,62.62066250,3.33336000,02_PAPER1_NB02_residual_PID_TD3_forecast_breakthrough.ipynb,26,0
+V1 multi-scenario,Perfect forecast,2.45413500,-3.20345798,5.23238000,65.40475000,3.33336000,02_PAPER1_NB02_residual_PID_TD3_forecast_breakthrough.ipynb,26,0
+V1 multi-scenario,Noisy forecast,2.44990800,-3.37018026,5.59324800,69.91560000,1.66668000,02_PAPER1_NB02_residual_PID_TD3_forecast_breakthrough.ipynb,26,0
+V2 hard,Reactive residual,3.21360800,0.00000000,4.67117200,58.38965000,3.33336000,04_PAPER1_NB04_information_value_oracle_semantic_benchmark.ipynb,22,0
+V2 hard,Future disturbance,3.34707500,4.15318234,5.10876500,63.85956250,1.66668000,04_PAPER1_NB04_information_value_oracle_semantic_benchmark.ipynb,22,0
+V2 hard,Thermal oracle,2.97060800,-7.56159432,5.42557300,67.81966250,3.33336000,04_PAPER1_NB04_information_value_oracle_semantic_benchmark.ipynb,22,0
+V2 hard,Risk oracle,2.90328400,-9.65656048,6.19722000,77.46525000,3.33336000,04_PAPER1_NB04_information_value_oracle_semantic_benchmark.ipynb,22,0

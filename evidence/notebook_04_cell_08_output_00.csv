@@ -1,0 +1,3 @@
+Unnamed: 0,IAE,ISE,ITAE,IAVU,Energy_proxy,Time_outside_comfort_h,Mean_abs_residual,Mean_abs_residual_variation,Safety_violation_sum,J_relative
+PID,4.600659,2.168981,23.962003,909.431982,0.217295,0.0,0.0,0.0,0.0,3.5
+PID_FF,5.266142,2.907284,26.085283,1097.773012,0.219118,0.083333,0.862435,0.231012,0.0,3.698522

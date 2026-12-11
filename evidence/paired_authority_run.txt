@@ -1,0 +1,12 @@
+Device utilisé : cpu
+   predicted_crossing  persistence_crossing     n   benefit     saved    energy
+0               False                 False  2846  0.010717  0.011090  0.000502
+1                True                 False    13  0.023111  2.451923  0.000457
+2                True                  True     8  0.017042  1.835938  0.000425
+oracle agreement 9.536451770486565e-07
+                group         subset    n  effective_pct  positive_iae_pct  mean_iae_pid  mean_iae_pulse  mean_iae_benefit  mean_extra_effort  mean_band_minutes_saved  mean_initial_T
+No predicted crossing            All 2846          100.0         77.301476      0.215552        0.204835          0.010717           0.000502                 0.011090       25.239196
+No predicted crossing Effective only 2846          100.0         77.301476      0.215552        0.204835          0.010717           0.000502                 0.011090       25.239196
+   Predicted crossing            All   21          100.0        100.000000      0.477251        0.456452          0.020799           0.000445                 2.217262       25.665258
+   Predicted crossing Effective only   21          100.0        100.000000      0.477251        0.456452          0.020799           0.000445                 2.217262       25.665258
+total 2867

@@ -1,0 +1,15 @@
+notebook,mode,hard,episodes,actor_updates,critic_updates,finite
+01,reactive,False,3,66,133,True
+01,forecast_perfect,False,3,66,133,True
+01,forecast_noisy,False,3,66,133,True
+02,reactive,False,3,91,183,True
+02,forecast_perfect,False,3,91,183,True
+02,forecast_noisy,False,3,91,183,True
+04,reactive,False,3,91,183,True
+04,future_perturb,False,3,91,183,True
+04,thermal_oracle,False,3,91,183,True
+04,risk_oracle,False,3,91,183,True
+04,reactive,True,3,91,183,True
+04,future_perturb,True,3,91,183,True
+04,thermal_oracle,True,3,91,183,True
+04,risk_oracle,True,3,91,183,True

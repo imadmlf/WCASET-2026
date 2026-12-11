@@ -1,0 +1,7 @@
+figure,panel,source,description
+3,a,NB02 cell 26,Descriptive gain partition
+3,b,NB02 cell 29,Six evaluation noise levels
+4,a,"NB04 cells 14,15,22","Fixed, standard, hard relative IAE"
+4,b,NB04 cell 22,Correction-bound utilization and IAE
+5,a,NB02 cell 26,IAE vs IAVU
+5,b,NB04 cell 22,IAE vs IAVU

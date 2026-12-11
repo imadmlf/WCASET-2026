@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.tex
+*.aux
+*.log
+*.out
+*.pdf
+evidence/source_notebooks.zip
+data/synthetic_evaluation_profiles.csv
+evidence/paired_authority_states.csv
