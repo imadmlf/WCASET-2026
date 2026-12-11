@@ -1,0 +1,213 @@
+table,method,metric,article_value,source_value,rounding_match
+1,PID,IAE,4.862,4.861857,True
+1,PID,ISE,2.59,2.593522,True
+1,PID,ITAE,23.45,23.447049,True
+1,PID,Energy_proxy,0.1840,0.183993,True
+1,PID,Out_min,3.33,3.33336,True
+1,PID,IAVU,825.6,825.645951,True
+1,Noisy-future TD3,IAE,69.996,69.995761,True
+1,Noisy-future TD3,ISE,599.62,599.618818,True
+1,Noisy-future TD3,ITAE,546.47,546.468558,True
+1,Noisy-future TD3,Energy_proxy,0.5720,0.571953,True
+1,Noisy-future TD3,Out_min,559.33,559.33332,True
+1,Noisy-future TD3,IAVU,514.7,514.706885,True
+1,Perfect-future TD3,IAE,86.278,86.27757,True
+1,Perfect-future TD3,ISE,761.06,761.063529,True
+1,Perfect-future TD3,ITAE,565.89,565.890919,True
+1,Perfect-future TD3,Energy_proxy,0.4863,0.486273,True
+1,Perfect-future TD3,Out_min,649.33,649.33332,True
+1,Perfect-future TD3,IAVU,564.4,564.407329,True
+1,Reactive TD3,IAE,103.114,103.114319,True
+1,Reactive TD3,ISE,1270.55,1270.554258,True
+1,Reactive TD3,ITAE,826.24,826.235593,True
+1,Reactive TD3,Energy_proxy,0.0012,0.001156,True
+1,Reactive TD3,Out_min,610.67,610.66668,True
+1,Reactive TD3,IAVU,0.6,0.583333,True
+2,Noisy-future residual,IAE,2.450,2.449908,True
+2,Noisy-future residual,IAVU,1050.5,1050.48829,True
+2,Noisy-future residual,Energy_proxy,0.1825,0.182489,True
+2,Noisy-future residual,Out_min,1.67,1.66668,True
+2,Noisy-future residual,IAE_reduction_vs_PID_pct,46.19,46.187044165182535,True
+2,Perfect-future residual,IAE,2.454,2.454135,True
+2,Perfect-future residual,IAVU,1061.5,1061.516341,True
+2,Perfect-future residual,Energy_proxy,0.1821,0.182088,True
+2,Perfect-future residual,Out_min,3.33,3.33336,True
+2,Perfect-future residual,IAE_reduction_vs_PID_pct,46.09,46.094196856502464,True
+2,Reactive residual,IAE,2.535,2.535354,True
+2,Reactive residual,IAVU,1133.0,1132.952691,True
+2,Reactive residual,Energy_proxy,0.1820,0.181993,True
+2,Reactive residual,Out_min,3.33,3.33336,True
+2,Reactive residual,IAE_reduction_vs_PID_pct,44.31,44.31019743287186,True
+2,PID,IAE,4.553,4.552636,True
+2,PID,IAVU,833.6,833.573205,True
+2,PID,Energy_proxy,0.1814,0.181359,True
+2,PID,Out_min,3.33,3.33336,True
+2,PID,IAE_reduction_vs_PID_pct,0.00,0.0,True
+2,PID + feedforward,IAE,4.864,4.863733,True
+2,PID + feedforward,IAVU,851.6,851.55822,True
+2,PID + feedforward,Energy_proxy,0.1799,0.179932,True
+2,PID + feedforward,Out_min,3.33,3.33336,True
+2,PID + feedforward,IAE_reduction_vs_PID_pct,-6.83,-6.83333787282796,True
+3,Reactive residual,IAE,2.240,2.239955,True
+3,Reactive residual,IAVU,1000.3,1000.301465,True
+3,Reactive residual,Energy_proxy,0.1671,0.167127,True
+3,Reactive residual,Out_min,3.33,3.33336,True
+3,Reactive residual,J_relative,3.052,3.051706,True
+3,Basic forecast,IAE,2.404,2.403646,True
+3,Basic forecast,IAVU,875.6,875.646032,True
+3,Basic forecast,Energy_proxy,0.1666,0.166585,True
+3,Basic forecast,Out_min,1.67,1.66668,True
+3,Basic forecast,J_relative,3.052,3.052031,True
+3,Utility raw,IAE,2.298,2.297706,True
+3,Utility raw,IAVU,1006.7,1006.653613,True
+3,Utility raw,Energy_proxy,0.1680,0.167951,True
+3,Utility raw,Out_min,1.67,1.66668,True
+3,Utility raw,J_relative,3.071,3.071117,True
+3,Split adaptive,IAE,2.940,2.939758,True
+3,Split adaptive,IAVU,991.9,991.897043,True
+3,Split adaptive,Energy_proxy,0.1681,0.168093,True
+3,Split adaptive,Out_min,1.67,1.66668,True
+3,Split adaptive,J_relative,3.210,3.209908,True
+3,Split calibrated,IAE,3.099,3.099042,True
+3,Split calibrated,IAVU,963.0,962.964813,True
+3,Split calibrated,Energy_proxy,0.1681,0.168085,True
+3,Split calibrated,Out_min,1.67,1.66668,True
+3,Split calibrated,J_relative,3.237,3.237034,True
+3,PID,IAE,4.448,4.447953,True
+3,PID,IAVU,841.2,841.212413,True
+3,PID,Energy_proxy,0.1662,0.166192,True
+3,PID,Out_min,3.33,3.33336,True
+3,PID,J_relative,3.500,3.5,True
+3,PID + FF,IAE,4.830,4.829837,True
+3,PID + FF,IAVU,920.9,920.884065,True
+3,PID + FF,Energy_proxy,0.1654,0.165391,True
+3,PID + FF,Out_min,1.67,1.66668,True
+3,PID + FF,J_relative,3.613,3.612926,True
+4,Thermal oracle,IAE,2.252,2.251964,True
+4,Thermal oracle,IAVU,797.5,797.52749,True
+4,Thermal oracle,Energy_proxy,0.1678,0.167831,True
+4,Thermal oracle,Out_min,3.33,3.33336,True
+4,Thermal oracle,J_relative,2.989,2.989492,True
+4,Thermal oracle,IAE_reduction_vs_PID_pct,49.53,49.52799403291223,True
+4,Risk oracle,IAE,2.210,2.210188,True
+4,Risk oracle,IAVU,908.9,908.880214,True
+4,Risk oracle,Energy_proxy,0.1682,0.168182,True
+4,Risk oracle,Out_min,3.33,3.33336,True
+4,Risk oracle,J_relative,3.016,3.015679,True
+4,Risk oracle,IAE_reduction_vs_PID_pct,50.46,50.464296088043234,True
+4,Reactive residual,IAE,2.334,2.334342,True
+4,Reactive residual,IAVU,939.5,939.497398,True
+4,Reactive residual,Energy_proxy,0.1680,0.168002,True
+4,Reactive residual,Out_min,3.33,3.33336,True
+4,Reactive residual,J_relative,3.052,3.051664,True
+4,Reactive residual,IAE_reduction_vs_PID_pct,47.68,47.68170212613363,True
+4,Future disturbance,IAE,2.477,2.476614,True
+4,Future disturbance,IAVU,969.4,969.38298,True
+4,Future disturbance,Energy_proxy,0.1699,0.169908,True
+4,Future disturbance,Out_min,1.67,1.66668,True
+4,Future disturbance,J_relative,3.098,3.097672,True
+4,Future disturbance,IAE_reduction_vs_PID_pct,44.49,44.49303959291839,True
+4,PID,IAE,4.462,4.461808,True
+4,PID,IAVU,844.2,844.193644,True
+4,PID,Energy_proxy,0.1676,0.167594,True
+4,PID,Out_min,3.33,3.33336,True
+4,PID,J_relative,3.500,3.5,True
+4,PID,IAE_reduction_vs_PID_pct,0.00,0.0,True
+4,PID + feedforward,IAE,4.845,4.844889,True
+4,PID + feedforward,IAVU,927.1,927.143774,True
+4,PID + feedforward,Energy_proxy,0.1668,0.166792,True
+4,PID + feedforward,Out_min,1.67,1.66668,True
+4,PID + feedforward,J_relative,3.614,3.61376,True
+4,PID + feedforward,IAE_reduction_vs_PID_pct,-8.59,-8.585779576351115,True
+4,Risk oracle,IAE,2.903,2.903284,True
+4,Risk oracle,IAVU,1133.8,1133.751976,True
+4,Risk oracle,Energy_proxy,0.2252,0.225221,True
+4,Risk oracle,Out_min,3.33,3.33336,True
+4,Risk oracle,J_relative,3.062,3.062409,True
+4,Risk oracle,IAE_reduction_vs_PID_pct,44.21,44.210498199749146,True
+4,Thermal oracle,IAE,2.971,2.970608,True
+4,Thermal oracle,IAVU,1225.0,1224.961366,True
+4,Thermal oracle,Energy_proxy,0.2257,0.225709,True
+4,Thermal oracle,Out_min,3.33,3.33336,True
+4,Thermal oracle,J_relative,3.097,3.096613,True
+4,Thermal oracle,IAE_reduction_vs_PID_pct,42.92,42.91680029792485,True
+4,Reactive residual,IAE,3.214,3.213608,True
+4,Reactive residual,IAVU,1233.4,1233.387827,True
+4,Reactive residual,Energy_proxy,0.2256,0.225598,True
+4,Reactive residual,Out_min,3.33,3.33336,True
+4,Reactive residual,J_relative,3.144,3.144201,True
+4,Reactive residual,IAE_reduction_vs_PID_pct,38.25,38.24731259453071,True
+4,Future disturbance,IAE,3.347,3.347075,True
+4,Future disturbance,IAVU,1159.8,1159.810004,True
+4,Future disturbance,Energy_proxy,0.2273,0.227291,True
+4,Future disturbance,Out_min,1.67,1.66668,True
+4,Future disturbance,J_relative,3.162,3.161845,True
+4,Future disturbance,IAE_reduction_vs_PID_pct,35.68,35.68261088544056,True
+4,PID,IAE,5.204,5.203997,True
+4,PID,IAVU,1096.2,1096.221631,True
+4,PID,Energy_proxy,0.2270,0.22701,True
+4,PID,Out_min,7.38,7.38096,True
+4,PID,J_relative,3.500,3.5,True
+4,PID,IAE_reduction_vs_PID_pct,0.00,0.0,True
+4,PID + feedforward,IAE,5.626,5.625533,True
+4,PID + feedforward,IAVU,1160.4,1160.388809,True
+4,PID + feedforward,Energy_proxy,0.2254,0.225368,True
+4,PID + feedforward,Out_min,7.38,7.38096,True
+4,PID + feedforward,J_relative,3.598,3.59766,True
+4,PID + feedforward,IAE_reduction_vs_PID_pct,-8.10,-8.100235261473054,True
+5,Original PID,IAE,5.204,5.203997002763244,True
+5,Original PID,IAVU,1096.2,1096.2216310208964,True
+5,Original PID,Energy_proxy,0.2270,0.2270098403095322,True
+5,Original PID,Outside_min,7.38,7.380952380952381,True
+5,IAE-tuned PID,IAE,3.287,3.2868800034571213,True
+5,IAE-tuned PID,IAVU,1313.9,1313.9381862262442,True
+5,IAE-tuned PID,Energy_proxy,0.2359,0.2359177423430934,True
+5,IAE-tuned PID,Outside_min,3.33,3.333333333333333,True
+5,Persistence MPC,IAE,0.823,0.8225729562621931,True
+5,Persistence MPC,IAVU,3583.4,3583.40367295711,True
+5,Persistence MPC,Energy_proxy,0.2274,0.2273606802921099,True
+5,Persistence MPC,Outside_min,3.33,3.333333333333333,True
+5,Exact-future MPC,IAE,0.815,0.8145960923241231,True
+5,Exact-future MPC,IAVU,2926.3,2926.3310697196,True
+5,Exact-future MPC,Energy_proxy,0.2267,0.2266766492951654,True
+5,Exact-future MPC,Outside_min,3.33,3.333333333333333,True
+6,Reactive residual,IAE_C_h,2.535,2.535354,True
+6,Reactive residual,mean_abs_requested_residual,5.010,5.009653,True
+6,Reactive residual,bound_utilization_pct,62.62,62.6206625,True
+6,Reactive residual,IAE_change_vs_reactive_pct,+0.00,0.0,True
+6,Perfect forecast,IAE_C_h,2.454,2.454135,True
+6,Perfect forecast,mean_abs_requested_residual,5.232,5.23238,True
+6,Perfect forecast,bound_utilization_pct,65.40,65.40475,True
+6,Perfect forecast,IAE_change_vs_reactive_pct,-3.20,-3.20345798,True
+6,Noisy forecast,IAE_C_h,2.450,2.449908,True
+6,Noisy forecast,mean_abs_requested_residual,5.593,5.593248,True
+6,Noisy forecast,bound_utilization_pct,69.92,69.9156,True
+6,Noisy forecast,IAE_change_vs_reactive_pct,-3.37,-3.37018026,True
+6,Reactive residual,IAE_C_h,3.214,3.213608,True
+6,Reactive residual,mean_abs_requested_residual,4.671,4.671172,True
+6,Reactive residual,bound_utilization_pct,58.39,58.38965,True
+6,Reactive residual,IAE_change_vs_reactive_pct,+0.00,0.0,True
+6,Future disturbance,IAE_C_h,3.347,3.347075,True
+6,Future disturbance,mean_abs_requested_residual,5.109,5.108765,True
+6,Future disturbance,bound_utilization_pct,63.86,63.8595625,True
+6,Future disturbance,IAE_change_vs_reactive_pct,+4.15,4.15318234,True
+6,Thermal oracle,IAE_C_h,2.971,2.970608,True
+6,Thermal oracle,mean_abs_requested_residual,5.426,5.425573,True
+6,Thermal oracle,bound_utilization_pct,67.82,67.8196625,True
+6,Thermal oracle,IAE_change_vs_reactive_pct,-7.56,-7.56159432,True
+6,Risk oracle,IAE_C_h,2.903,2.903284,True
+6,Risk oracle,mean_abs_requested_residual,6.197,6.19722,True
+6,Risk oracle,bound_utilization_pct,77.47,77.46525,True
+6,Risk oracle,IAE_change_vs_reactive_pct,-9.66,-9.65656048,True
+7,Neither forecast,n,2846,2846.0,True
+7,Neither forecast,benefit,0.01072,0.0107167511845928,True
+7,Neither forecast,saved,0.011,0.0110901264933239,True
+7,Neither forecast,energy,0.000502,0.0005022690204623,True
+7,Exact future only,n,13,13.0,True
+7,Exact future only,benefit,0.02311,0.0231109804127308,True
+7,Exact future only,saved,2.452,2.451923076923077,True
+7,Exact future only,energy,0.000457,0.0004573554772413,True
+7,Both forecasts,n,8,8.0,True
+7,Both forecasts,benefit,0.01704,0.0170424958595315,True
+7,Both forecasts,saved,1.836,1.8359375,True
+7,Both forecasts,energy,0.000425,0.0004248070138669,True

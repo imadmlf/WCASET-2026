@@ -1,0 +1,65 @@
+benchmark,method,reference,metric,method_value,reference_value,relative_change_pct
+V1 multi-scenario,Residual_RL_reactive,PID,IAE,2.5353540000,4.5526360000,-44.3101974329
+V1 multi-scenario,Residual_RL_reactive,PID,IAVU,1132.9526910000,833.5732050000,35.9152002733
+V1 multi-scenario,Residual_RL_reactive,PID,Energy_proxy,0.1819930000,0.1813590000,0.3495828715
+V1 multi-scenario,Residual_RL_reactive,PID,Time_outside_comfort_h,0.0555560000,0.0555560000,0.0000000000
+V1 multi-scenario,Residual_PIRL_perfect,PID,IAE,2.4541350000,4.5526360000,-46.0941968565
+V1 multi-scenario,Residual_PIRL_perfect,PID,IAVU,1061.5163410000,833.5732050000,27.3453050833
+V1 multi-scenario,Residual_PIRL_perfect,PID,Energy_proxy,0.1820880000,0.1813590000,0.4019651630
+V1 multi-scenario,Residual_PIRL_perfect,PID,Time_outside_comfort_h,0.0555560000,0.0555560000,0.0000000000
+V1 multi-scenario,Residual_PIRL_noisy,PID,IAE,2.4499080000,4.5526360000,-46.1870441652
+V1 multi-scenario,Residual_PIRL_noisy,PID,IAVU,1050.4882900000,833.5732050000,26.0223197793
+V1 multi-scenario,Residual_PIRL_noisy,PID,Energy_proxy,0.1824890000,0.1813590000,0.6230735723
+V1 multi-scenario,Residual_PIRL_noisy,PID,Time_outside_comfort_h,0.0277780000,0.0555560000,-50.0000000000
+V1 multi-scenario,Residual_PIRL_perfect,Residual_RL_reactive,IAE,2.4541350000,2.5353540000,-3.2034579786
+V1 multi-scenario,Residual_PIRL_perfect,Residual_RL_reactive,IAVU,1061.5163410000,1132.9526910000,-6.3053250650
+V1 multi-scenario,Residual_PIRL_perfect,Residual_RL_reactive,Energy_proxy,0.1820880000,0.1819930000,0.0521998099
+V1 multi-scenario,Residual_PIRL_perfect,Residual_RL_reactive,Time_outside_comfort_h,0.0555560000,0.0555560000,0.0000000000
+V1 multi-scenario,Residual_PIRL_noisy,Residual_RL_reactive,IAE,2.4499080000,2.5353540000,-3.3701802589
+V1 multi-scenario,Residual_PIRL_noisy,Residual_RL_reactive,IAVU,1050.4882900000,1132.9526910000,-7.2787153122
+V1 multi-scenario,Residual_PIRL_noisy,Residual_RL_reactive,Energy_proxy,0.1824890000,0.1819930000,0.2725379548
+V1 multi-scenario,Residual_PIRL_noisy,Residual_RL_reactive,Time_outside_comfort_h,0.0277780000,0.0555560000,-50.0000000000
+V2 standard,Residual_TD3_thermal_oracle,Residual_TD3_reactive,IAE,2.2519640000,2.3343420000,-3.5289601952
+V2 standard,Residual_TD3_thermal_oracle,Residual_TD3_reactive,IAVU,797.5274900000,939.4973980000,-15.1112614364
+V2 standard,Residual_TD3_thermal_oracle,Residual_TD3_reactive,Energy_proxy,0.1678310000,0.1680020000,-0.1017845026
+V2 standard,Residual_TD3_thermal_oracle,Residual_TD3_reactive,J_relative,2.9894920000,3.0516640000,-2.0373147240
+V2 standard,Residual_TD3_risk_oracle,Residual_TD3_reactive,IAE,2.2101880000,2.3343420000,-5.3185865653
+V2 standard,Residual_TD3_risk_oracle,Residual_TD3_reactive,IAVU,908.8802140000,939.4973980000,-3.2588897069
+V2 standard,Residual_TD3_risk_oracle,Residual_TD3_reactive,Energy_proxy,0.1681820000,0.1680020000,0.1071415816
+V2 standard,Residual_TD3_risk_oracle,Residual_TD3_reactive,J_relative,3.0156790000,3.0516640000,-1.1791927290
+V2 standard,Residual_TD3_future_perturb,Residual_TD3_reactive,IAE,2.4766140000,2.3343420000,6.0947367609
+V2 standard,Residual_TD3_future_perturb,Residual_TD3_reactive,IAVU,969.3829800000,939.4973980000,3.1810180703
+V2 standard,Residual_TD3_future_perturb,Residual_TD3_reactive,Energy_proxy,0.1699080000,0.1680020000,1.1345103034
+V2 standard,Residual_TD3_future_perturb,Residual_TD3_reactive,J_relative,3.0976720000,3.0516640000,1.5076364895
+V2 hard,Residual_TD3_thermal_oracle,Residual_TD3_reactive,IAE,2.9706080000,3.2136080000,-7.5615943202
+V2 hard,Residual_TD3_thermal_oracle,Residual_TD3_reactive,IAVU,1224.9613660000,1233.3878270000,-0.6831963812
+V2 hard,Residual_TD3_thermal_oracle,Residual_TD3_reactive,Energy_proxy,0.2257090000,0.2255980000,0.0492025639
+V2 hard,Residual_TD3_thermal_oracle,Residual_TD3_reactive,J_relative,3.0966130000,3.1442010000,-1.5135164705
+V2 hard,Residual_TD3_risk_oracle,Residual_TD3_reactive,IAE,2.9032840000,3.2136080000,-9.6565604766
+V2 hard,Residual_TD3_risk_oracle,Residual_TD3_reactive,IAVU,1133.7519760000,1233.3878270000,-8.0782255848
+V2 hard,Residual_TD3_risk_oracle,Residual_TD3_reactive,Energy_proxy,0.2252210000,0.2255980000,-0.1671114106
+V2 hard,Residual_TD3_risk_oracle,Residual_TD3_reactive,J_relative,3.0624090000,3.1442010000,-2.6013604092
+V2 hard,Residual_TD3_future_perturb,Residual_TD3_reactive,IAE,3.3470750000,3.2136080000,4.1531823421
+V2 hard,Residual_TD3_future_perturb,Residual_TD3_reactive,IAVU,1159.8100040000,1233.3878270000,-5.9655058522
+V2 hard,Residual_TD3_future_perturb,Residual_TD3_reactive,Energy_proxy,0.2272910000,0.2255980000,0.7504499153
+V2 hard,Residual_TD3_future_perturb,Residual_TD3_reactive,J_relative,3.1618450000,3.1442010000,0.5611600531
+V2 hard,Residual_TD3_risk_oracle,IAE-tuned PID,IAE,2.9032840000,3.2868800035,-11.6705204648
+V2 hard,Residual_TD3_risk_oracle,IAE-tuned PID,IAVU,1133.7519760000,1313.9381862262,-13.7134465011
+V2 hard,Residual_TD3_risk_oracle,IAE-tuned PID,Energy_proxy,0.2252210000,0.2359177423,-4.5340982992
+V2 hard,Residual_TD3_risk_oracle,Exact-future MPC,IAE,2.9032840000,0.8145960923,256.4077985835
+V2 hard,Residual_TD3_risk_oracle,Exact-future MPC,IAVU,1133.7519760000,2926.3310697196,-61.2568793828
+V2 hard,Residual_TD3_risk_oracle,Exact-future MPC,Energy_proxy,0.2252210000,0.2266766493,-0.6421699366
+V2 hard,Exact-future MPC,Persistence MPC,IAE,0.8145960923,0.8225729563,-0.9697454648
+V2 hard,Exact-future MPC,Persistence MPC,IAVU,2926.3310697196,3583.4036729571,-18.3365499175
+V2 hard,Exact-future MPC,Persistence MPC,Energy_proxy,0.2266766493,0.2273606803,-0.3008572089
+V2 hard,Exact-future MPC,Persistence MPC,Outside_min,3.3333333333,3.3333333333,0.0000000000
+V2 hard,IAE-tuned PID,Original PID,IAE,3.2868800035,5.2039970028,-36.8393178991
+V2 hard,IAE-tuned PID,Original PID,IAVU,1313.9381862262,1096.2216310209,19.8606330184
+V2 hard,IAE-tuned PID,Original PID,Energy_proxy,0.2359177423,0.2270098403,3.9240158142
+V2 hard,IAE-tuned PID,Original PID,Outside_min,3.3333333333,7.3809523810,-54.8387096774
+Early adaptive authority,Residual_TD3_split_adaptive,Residual_TD3_split_calibrated,IAE,2.9397580000,3.0990420000,-5.1397819068
+Early adaptive authority,Residual_TD3_split_adaptive,Residual_TD3_split_calibrated,J_relative,3.2099080000,3.2370340000,-0.8379893446
+Early adaptive authority,Residual_TD3_split_adaptive,Residual_TD3_basic,IAE,2.9397580000,2.4036460000,22.3041163299
+Early adaptive authority,Residual_TD3_split_adaptive,Residual_TD3_basic,J_relative,3.2099080000,3.0520310000,5.1728504724
+Early adaptive authority,Residual_TD3_split_adaptive,Residual_TD3_reactive,IAE,2.9397580000,2.2399550000,31.2418329833
+Early adaptive authority,Residual_TD3_split_adaptive,Residual_TD3_reactive,J_relative,3.2099080000,3.0517060000,5.1840511504
