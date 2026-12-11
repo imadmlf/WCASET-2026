@@ -14,3 +14,5 @@ Future disturbance uses noisy mean/max features; thermal and risk oracles use a 
 
 ## Authority diagnostics
 Magnitude: mean absolute requested residual / 8 × 100; not forecast-specific authority or saturation frequency. Paired: clone the PID state including controller memory and actuator state, compare unchanged PID with +8-point first-step pulse, then PID in both branches. Horizon six steps; common noise draws, exact exogenous disturbances, persistence comparator. Outputs are conditional local outcomes, not an online adaptive rule.
+
+The fourth notebook, `04_Diagnostics.ipynb`, groups data generation and the two diagnostics without retraining TD3. The paired experiment implementation is embedded and also available as `evidence/paired_authority.py`. The archive `evidence/source_notebooks.zip` contains the three historical repository snapshots, with historical figures stored separately.

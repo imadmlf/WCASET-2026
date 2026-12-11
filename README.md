@@ -22,23 +22,19 @@ flowchart TD
 
 | Notebook | Purpose | Outputs |
 |---|---|---|
-| [00 — Synthetic data](00_Synthetic_Data_Generation.ipynb) | Generate all 78 evaluation profiles from the historical generators; deterministic replay checks | 11,232 synthetic rows, profile manifest, example plot |
-| [01 — Direct TD3](WCASET_Conference_Notebooks/01_PAPER1_NB01_negative_baseline_TD3_incremental_forecast.ipynb) | PID vs reactive/perfect/noisy direct TD3 | Historical training and evaluation tables, plots |
-| [02 — Residual TD3](WCASET_Conference_Notebooks/02_PAPER1_NB02_residual_PID_TD3_forecast_breakthrough.ipynb) | V1 PID anchor with bounded corrections; noise sweep | Fixed/multi-scenario results, noise sensitivity |
-| [04 — Future representation](WCASET_Conference_Notebooks/04_PAPER1_NB04_information_value_oracle_semantic_benchmark.ipynb) | V2 reactive, disturbance, thermal and risk variants | Fixed, standard and hard results |
-| [Authority magnitude](Authority_Diagnostic_V1_V2.ipynb) | Derive mean absolute requested residual / 8 from saved tables | Seven diagnostic rows, horizontal bar plot |
-| [Paired authority](Paired_Predictive_Authority_Diagnostic.ipynb) | Simulate two first-step decisions from identical PID-visited states | 2,867 states, grouped effects, plot |
+| [1 — Direct TD3](WCASET_Conference_Notebooks/01_PAPER1_NB01_negative_baseline_TD3_incremental_forecast.ipynb) | PID vs reactive/perfect/noisy direct TD3 | Historical training and evaluation tables, plots |
+| [2 — Residual TD3](WCASET_Conference_Notebooks/02_PAPER1_NB02_residual_PID_TD3_forecast_breakthrough.ipynb) | V1 bounded residual learning | Fixed/multi-scenario results, noise sensitivity |
+| [3 — Future representation](WCASET_Conference_Notebooks/04_PAPER1_NB04_information_value_oracle_semantic_benchmark.ipynb) | V2 reactive, disturbance, thermal and risk variants | Fixed, standard and hard results |
+| [4 — Diagnostics](04_Diagnostics.ipynb) | Generate synthetic profiles; evaluate requested residual amplitude; run the paired cooling-pulse experiment | 78 profiles, 11,232 rows, seven amplitude rows, 2,867 states from 21 episodes, grouped results and plots |
 
-Historical identifiers are retained for traceability; the omitted identifier belongs to an excluded advanced experiment. The three original training notebooks preserve computational source cells and saved numeric/table outputs (V2 export cell made portable outside Colab); embedded PNG outputs were extracted to `figures/historical/` (52 figures; manifest includes original cell/output coordinates). These figures are historical execution artifacts, not new training runs.
+The first three entries retain the historical filenames (NB01, NB02, original NB04); the fourth is a new consolidated supporting notebook. The original numbering gap belongs to an excluded advanced experiment. The three original training notebooks preserve computational source cells and saved numeric/table outputs (V2 export cell made portable outside Colab); embedded PNG outputs were extracted to `figures/historical/` (52 figures; manifest includes original cell/output coordinates). These figures are historical execution artifacts, not new training runs.
 
 ## Repository layout
 
 ```text
 WCASET-2026/
-  00_Synthetic_Data_Generation.ipynb
+  04_Diagnostics.ipynb         # fourth notebook: data generation and both diagnostics
   WCASET_Conference_Notebooks/  # three historical training notebooks
-  Authority_Diagnostic_V1_V2.ipynb
-  Paired_Predictive_Authority_Diagnostic.ipynb
   data/                       # generated exogenous profiles by benchmark and seed
   evidence/                   # controller tables, checks, paired-state partitions, scripts
   figures/                    # regenerated comparisons and historical plots
@@ -62,7 +58,7 @@ python evidence/paired_authority.py
 jupyter notebook
 ```
 
-Open and execute the data and two diagnostic notebooks from the repository root. To regenerate the partitioned CSVs after the data notebook and paired script: `python evidence/export_partitions.py`. Full unpartitioned CSVs are generated locally and ignored by Git. The verification script recreates the source notebook ZIP locally if absent. To reproduce conventional-controller simulations and short TD3 tests, run `python evidence/replicate.py`. This optional command runs 14 three-episode tests; it does not reproduce full historical training. For full training, execute the three original notebooks separately; retain the historical output snapshots in a separate copy. CPU or GPU PyTorch may be used; hardware and software differences may change results. Dependencies are not a frozen historical environment.
+Open and execute `04_Diagnostics.ipynb` from the repository root. It contains the complete paired intervention implementation and the other two supporting analyses. To regenerate the partitioned CSVs after the data notebook and paired script: `python evidence/export_partitions.py`. Full unpartitioned CSVs are generated locally and ignored by Git. The tracked `evidence/source_notebooks.zip` contains the three repository source snapshots with numeric outputs (PNG outputs are separately archived in `figures/historical/`); the verifier recreates it locally if absent. To reproduce conventional-controller simulations and short TD3 tests, run `python evidence/replicate.py`. This optional command runs 14 three-episode tests; it does not reproduce full historical training. For full training, execute the three original notebooks separately; retain the historical output snapshots in a separate copy. CPU or GPU PyTorch may be used; hardware and software differences may change results. Dependencies are not a frozen historical environment.
 
 ## Main experimental findings
 
@@ -84,6 +80,20 @@ Open and execute the data and two diagnostic notebooks from the repository root.
 
 The paired experiment uses a fixed +8 percentage-point cooling pulse for one step, then PID, and 16 matched process-noise draws per state. It is not a deployed selector or new TD3 policy. Oracles use exact simulator information. The crossing states are rare and clustered; adjacent horizons overlap. The aggregate comparisons do not identify a causal forecast effect or establish statistical superiority. No measured electrical savings, real-building validation, or general stability guarantee is claimed.
 
+## Future work — measured-data extension (planned for this conference)
+
+First: chronological data cleaning, model identification and held-out validation; rerun PID and reactive residual references in a calibrated simulator. Subsequent research stages retain the original historical identifiers in this roadmap only:
+
+| Stage | Planned scientific question |
+|---|---|
+| NB05 | Learned semantic forecasting from available measurements rather than privileged future inputs |
+| NB06 | Uncertainty-aware semantic forecasts under matched forecast conditions |
+| NB07 | Closed-loop information-value diagnostics and paired comparisons |
+| NB08 | Value-of-information-guided residual decisions |
+| NB09 | Control-sufficient future representations |
+
+No measured-building results, raw measured data, or advanced implementation is included in this conference repository. These are planned extensions relative to WCASET, not evidence of live deployment. Calibrated simulation is distinct from real-world control. Electrical energy savings require validated measurements.
+
 ## Documentation and provenance
 
 - [Experiment guide](docs/EXPERIMENTS.md)
@@ -91,6 +101,7 @@ The paired experiment uses a fixed +8 percentage-point cooling pulse for one ste
 - [Results and verification](evidence/README.md)
 - [Figure guide](figures/README.md)
 - [Reproduction procedure](docs/REPRODUCTION.md)
+- [Consolidated diagnostic execution validation](docs/DIAGNOSTIC_VALIDATION.md)
 - [Scientific scope and limitations](SCIENTIFIC_REVIEW.md)
 
 AI assistance was used to organize and document this research and prepare derived analyses. Historical notebooks and their recorded outputs are distinguished from fresh deterministic diagnostics. Conference publication eligibility and double-blind requirements remain subject to the organizers' rules. No specific research funding was reported by the author.
