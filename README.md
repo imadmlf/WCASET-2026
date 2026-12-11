@@ -27,17 +27,15 @@ flowchart TD
 | [1 — Direct TD3](WCASET_Conference_Notebooks/01_PAPER1_NB01_negative_baseline_TD3_incremental_forecast.ipynb) | PID vs reactive/perfect/noisy direct TD3 | Historical training and evaluation tables, plots |
 | [2 — Residual TD3](WCASET_Conference_Notebooks/02_PAPER1_NB02_residual_PID_TD3_forecast_breakthrough.ipynb) | V1 bounded residual learning | Fixed/multi-scenario results, noise sensitivity |
 | [3 — Adaptive authority](WCASET_Conference_Notebooks/03_PAPER1_NB03_adaptive_predictive_authority_TD3_diagnostic.ipynb) | Early split adaptive TD3, historical v1.9 | Fixed, multi-scenario, noise sweep |
-| [4 — Future representation](WCASET_Conference_Notebooks/04_PAPER1_NB04_information_value_oracle_semantic_benchmark.ipynb) | V2 reactive, disturbance, thermal and risk variants | Fixed, standard and hard results |
-| [5 — Diagnostics](WCASET_Conference_Notebooks/05_Diagnostics.ipynb) | Generate synthetic profiles; pulse and magnitude diagnostics; tuned PID and matched MPC | 100 evaluation profiles, 14,400 rows; 2,867 pulse states; tuned PID; matched MPC |
+| [4 — Future representation](WCASET_Conference_Notebooks/04_PAPER1_NB04_information_value_oracle_semantic_benchmark.ipynb) | V2 reactive, disturbance, thermal and risk variants; Part II: synthetic generators, authority diagnostics, tuned PID and matched MPC | Fixed, standard and hard results; 100 profiles; 2,867 pulse states; 3,024 matched MPC states |
 
-The historical NB01, NB02 and NB04 entries retain the historical filenames (NB01, NB02, original NB04); the fifth is a consolidated supporting notebook. The restored historical NB03 tests early adaptive authority; later methods remain excluded. The four historical training notebooks preserve computational source cells and saved numeric/table outputs (V2 export cell made portable outside Colab); embedded PNG outputs were extracted to `figures/historical/` (74 total historical figures; manifests includes original cell/output coordinates). These figures are historical execution artifacts, not new training runs.
+The historical NB01, NB02 and NB04 entries retain the historical filenames (NB01, NB02, original NB04); the supporting diagnostics are consolidated into Part II of notebook 4. The restored historical NB03 tests early adaptive authority; later methods remain excluded. The four historical training notebooks preserve computational source cells and saved numeric/table outputs (V2 export cell made portable outside Colab); embedded PNG outputs were extracted to `figures/historical/` (74 total historical figures; manifests includes original cell/output coordinates). These figures are historical execution artifacts, not new training runs.
 
 ## Repository layout
 
 ```text
 WCASET-2026/
-  WCASET_Conference_Notebooks/05_Diagnostics.ipynb  # supporting diagnostics and PID tuning
-  WCASET_Conference_Notebooks/  # four historical training notebooks
+  WCASET_Conference_Notebooks/  # four historical training notebooks (notebook 4 includes the supporting diagnostics)
   data/                       # generated exogenous profiles by benchmark and seed
   evidence/                   # controller tables, checks, paired-state partitions, scripts
   figures/                    # regenerated comparisons and historical plots
@@ -61,7 +59,7 @@ python evidence/paired_authority.py
 jupyter notebook
 ```
 
-Open and execute `WCASET_Conference_Notebooks/05_Diagnostics.ipynb` from the repository root. It contains the complete paired intervention implementation and the magnitude, data, PID-tuning and MPC analyses. To regenerate the partitioned CSVs after the data notebook and paired script: `python evidence/export_partitions.py`. Full unpartitioned CSVs are generated locally and ignored by Git. The tracked `evidence/source_notebooks.zip` contains the three repository source snapshots with numeric outputs (PNG outputs are separately archived in `figures/historical/`); the verifier recreates it locally if absent. To reproduce conventional-controller simulations and short TD3 tests, run `python evidence/replicate.py`. This optional command runs 14 three-episode tests; it does not reproduce full historical training. For full training, execute the four historical notebooks separately; retain the historical output snapshots in a separate copy. CPU or GPU PyTorch may be used; hardware and software differences may change results. Dependencies are not a frozen historical environment.
+Open `WCASET_Conference_Notebooks/04_PAPER1_NB04_information_value_oracle_semantic_benchmark.ipynb` and run Part II in a fresh kernel from the repository root, without running the historical training cells. It contains the complete paired intervention implementation and the magnitude, data, PID-tuning and MPC analyses. To regenerate the partitioned CSVs after the data notebook and paired script: `python evidence/export_partitions.py`. Full unpartitioned CSVs are generated locally and ignored by Git. The tracked `evidence/source_notebooks.zip` contains the three repository source snapshots with numeric outputs (PNG outputs are separately archived in `figures/historical/`); the verifier recreates it locally if absent. To reproduce conventional-controller simulations and short TD3 tests, run `python evidence/replicate.py`. This optional command runs 14 three-episode tests; it does not reproduce full historical training. For full training, execute the four historical notebooks separately; retain the historical output snapshots in a separate copy. CPU or GPU PyTorch may be used; hardware and software differences may change results. Dependencies are not a frozen historical environment.
 
 ## Main experimental findings
 
@@ -121,4 +119,7 @@ Six-step LP-MPC with known hard dynamics and fixed tracking/slew objective; both
 
 ![Strong reference comparison](figures/strong_reference_comparison.png)
 
-The conference-only fifth notebook is a diagnostic container; the thesis roadmap NB05–NB09 retains its original distinct numbering. The 100 profiles are 78 legacy evaluation profiles plus 22 NB03 profiles; the additional 21 PID calibration profiles are generated on demand.
+Part II of the conference notebook 4 contains the supporting diagnostics; the thesis roadmap NB05–NB09 retains its original distinct numbering. The 100 profiles are 78 legacy evaluation profiles plus 22 NB03 profiles; the additional 21 PID calibration profiles are generated on demand.
+
+### Shared scientific message
+Exact future V1 residual TD3 improves IAE by 3.20% relative to reactive TD3 (noisy future: 3.37%, separate training runs). Exact-future MPC improves IAE by 0.97% relative to persistence and reduces IAVU by 18.34%; 69.48% of same-state feasible commands differ. MPC is the stronger tracking baseline in the hard benchmark. These distinct protocols illustrate that forecast-specific action influence and objective-specific decision value are different.
